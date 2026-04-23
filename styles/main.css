@@ -1,0 +1,21 @@
+body { 
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+Input {
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #333;
+}
+
+input[types="submit"] {
+    padding: 8px 16px;
+    margin: 8px 0;
+    border:1px solid #333;
+}
+
+.message {
+    color:blue;
+    margin-top: 20px;
+}
